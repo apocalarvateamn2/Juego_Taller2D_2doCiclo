@@ -1,0 +1,746 @@
+fileFormatVersion: 2
+guid: 7d1e5de4b62f7644fae89359cf2b89b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8519039065969124002
+    second: "animacion madre ni\xF1o game over spritesheet_0"
+  - first:
+      213: -5324018021458295763
+    second: "animacion madre ni\xF1o game over spritesheet_1"
+  - first:
+      213: -1863685289169861852
+    second: "animacion madre ni\xF1o game over spritesheet_2"
+  - first:
+      213: -6017778210588039668
+    second: "animacion madre ni\xF1o game over spritesheet_3"
+  - first:
+      213: 8727599293005331307
+    second: "animacion madre ni\xF1o game over spritesheet_4"
+  - first:
+      213: -3887389922865001158
+    second: "animacion madre ni\xF1o game over spritesheet_5"
+  - first:
+      213: -5315408604573725385
+    second: "animacion madre ni\xF1o game over spritesheet_6"
+  - first:
+      213: 31992768627931375
+    second: "animacion madre ni\xF1o game over spritesheet_7"
+  - first:
+      213: 4665927142436549414
+    second: "animacion madre ni\xF1o game over spritesheet_8"
+  - first:
+      213: -7216203331381777523
+    second: "animacion madre ni\xF1o game over spritesheet_9"
+  - first:
+      213: -1531763560820284880
+    second: "animacion madre ni\xF1o game over spritesheet_10"
+  - first:
+      213: 1962559463206918896
+    second: "animacion madre ni\xF1o game over spritesheet_11"
+  - first:
+      213: 366618664279245488
+    second: "animacion madre ni\xF1o game over spritesheet_12"
+  - first:
+      213: 2916402947165207808
+    second: "animacion madre ni\xF1o game over spritesheet_13"
+  - first:
+      213: 2495692803498017050
+    second: "animacion madre ni\xF1o game over spritesheet_14"
+  - first:
+      213: -6811711114324601856
+    second: "animacion madre ni\xF1o game over spritesheet_15"
+  - first:
+      213: -2816395240686419811
+    second: "animacion madre ni\xF1o game over spritesheet_16"
+  - first:
+      213: 1947195972209319009
+    second: "animacion madre ni\xF1o game over spritesheet_17"
+  - first:
+      213: 5351298783626952262
+    second: "animacion madre ni\xF1o game over spritesheet_18"
+  - first:
+      213: -8981181877155854940
+    second: "animacion madre ni\xF1o game over spritesheet_19"
+  - first:
+      213: 2942684431184794061
+    second: "animacion madre ni\xF1o game over spritesheet_20"
+  - first:
+      213: -5342001950896970664
+    second: "animacion madre ni\xF1o game over spritesheet_21"
+  - first:
+      213: -6430994219974637978
+    second: "animacion madre ni\xF1o game over spritesheet_22"
+  - first:
+      213: 5169127801239795687
+    second: "animacion madre ni\xF1o game over spritesheet_23"
+  - first:
+      213: 7012672802738238248
+    second: "animacion madre ni\xF1o game over spritesheet_24"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d1c35fa1b46c980800000000000000
+      internalID: -8519039065969124002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_1"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24433d31d94d16b0800000000000000
+      internalID: -5324018021458295763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_2"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423c8ed8a1cd226e0800000000000000
+      internalID: -1863685289169861852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_3"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0660dcd99e8c7ca0800000000000000
+      internalID: -6017778210588039668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_4"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b7881f059ae1970800000000000000
+      internalID: 8727599293005331307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_5"
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dc23026773d0ac0800000000000000
+      internalID: -3887389922865001158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_6"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d04505900eb36b0800000000000000
+      internalID: -5315408604573725385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_7"
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8f279e049a17000800000000000000
+      internalID: 31992768627931375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623b8c0d304b0c040800000000000000
+      internalID: 4665927142436549414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_9"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8baffd9d45eadb90800000000000000
+      internalID: -7216203331381777523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_10"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0326b6538251ebae0800000000000000
+      internalID: -1531763560820284880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_11"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa97070f696c3b10800000000000000
+      internalID: 1962559463206918896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_12"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b284649bbd761500800000000000000
+      internalID: 366618664279245488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_13"
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d3fa75705297820800000000000000
+      internalID: 2916402947165207808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_14"
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a118ffcc16b72a220800000000000000
+      internalID: 2495692803498017050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_15"
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0041a1ed4d0f771a0800000000000000
+      internalID: -6811711114324601856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_16"
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9009c353772ae8d0800000000000000
+      internalID: -2816395240686419811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_17"
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c9b978b64d50b10800000000000000
+      internalID: 1947195972209319009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_18"
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e701d24e1a34a40800000000000000
+      internalID: 5351298783626952262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_19"
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a503f4caae6c5380800000000000000
+      internalID: -8981181877155854940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_20"
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc197de26e386d820800000000000000
+      internalID: 2942684431184794061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_21"
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854a75f57856dd5b0800000000000000
+      internalID: -5342001950896970664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_22"
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66642dd64d480c6a0800000000000000
+      internalID: -6430994219974637978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animacion madre ni\xF1o game over spritesheet_23"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e77e77195e6cb740800000000000000
+      internalID: 5169127801239795687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9acf0a921d312f4a8f54982531b572b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "animacion madre ni\xF1o game over spritesheet_0": -8519039065969124002
+      "animacion madre ni\xF1o game over spritesheet_1": -5324018021458295763
+      "animacion madre ni\xF1o game over spritesheet_10": -1531763560820284880
+      "animacion madre ni\xF1o game over spritesheet_11": 1962559463206918896
+      "animacion madre ni\xF1o game over spritesheet_12": 366618664279245488
+      "animacion madre ni\xF1o game over spritesheet_13": 2916402947165207808
+      "animacion madre ni\xF1o game over spritesheet_14": 2495692803498017050
+      "animacion madre ni\xF1o game over spritesheet_15": -6811711114324601856
+      "animacion madre ni\xF1o game over spritesheet_16": -2816395240686419811
+      "animacion madre ni\xF1o game over spritesheet_17": 1947195972209319009
+      "animacion madre ni\xF1o game over spritesheet_18": 5351298783626952262
+      "animacion madre ni\xF1o game over spritesheet_19": -8981181877155854940
+      "animacion madre ni\xF1o game over spritesheet_2": -1863685289169861852
+      "animacion madre ni\xF1o game over spritesheet_20": 2942684431184794061
+      "animacion madre ni\xF1o game over spritesheet_21": -5342001950896970664
+      "animacion madre ni\xF1o game over spritesheet_22": -6430994219974637978
+      "animacion madre ni\xF1o game over spritesheet_23": 5169127801239795687
+      "animacion madre ni\xF1o game over spritesheet_3": -6017778210588039668
+      "animacion madre ni\xF1o game over spritesheet_4": 8727599293005331307
+      "animacion madre ni\xF1o game over spritesheet_5": -3887389922865001158
+      "animacion madre ni\xF1o game over spritesheet_6": -5315408604573725385
+      "animacion madre ni\xF1o game over spritesheet_7": 31992768627931375
+      "animacion madre ni\xF1o game over spritesheet_8": 4665927142436549414
+      "animacion madre ni\xF1o game over spritesheet_9": -7216203331381777523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
