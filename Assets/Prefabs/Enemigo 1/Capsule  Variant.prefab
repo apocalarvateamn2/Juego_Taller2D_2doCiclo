@@ -137,8 +137,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
-<<<<<<< HEAD
-=======
 --- !u!1 &9017935231866421124 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 420856264193191750, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
@@ -159,4 +157,3 @@ MonoBehaviour:
   projectilePrefab: {fileID: 5389600103088625777, guid: ccedcaa4bde0fd440901d4c917cb6f3d, type: 3}
   spawnOffset: 0.5
   cooldown: 2
->>>>>>> 9477f4ee8dd7535efda59d3010f9f05847ebeae4
