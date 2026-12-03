@@ -26,8 +26,6 @@ public class PuzzleImageController : MonoBehaviour
         {
             images[i].SetActive(completed[i]);
         }
-
-        CheckFinalDoor();
     }
 
     private void Update()
@@ -46,6 +44,8 @@ public class PuzzleImageController : MonoBehaviour
                 images[i].SetActive(true);
             }
         }
+
+        CheckFinalDoor();
     }
 
     private void CheckFinalDoor()
