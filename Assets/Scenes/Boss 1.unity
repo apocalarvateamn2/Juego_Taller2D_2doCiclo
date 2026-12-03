@@ -272,7 +272,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 471113871}
-  - {fileID: 707089942}
   m_Father: {fileID: 937901904}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &21890764
@@ -1029,6 +1028,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraZone
   cameraZoom: {fileID: 1180769207}
   zoneSize: 4.5
+  globalLight: {fileID: 0}
+  changeGlobalLight: 0
+  normalIntensity: 0
+  darkIntensity: 0
 --- !u!1001 &200555568
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3037,7 +3040,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 21890763}
+    m_TransformParent: {fileID: 1802291055}
     m_Modifications:
     - target: {fileID: 4170078133556596554, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
       propertyPath: m_Name
@@ -3045,11 +3048,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8336290842283732995, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.4857397
+      value: -9.14878
       objectReference: {fileID: 0}
     - target: {fileID: 8336290842283732995, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -17.884918
+      value: -13.572268
       objectReference: {fileID: 0}
     - target: {fileID: 8336290842283732995, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3091,11 +3094,6 @@ PrefabInstance:
 --- !u!4 &707089942 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8336290842283732995, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
-  m_PrefabInstance: {fileID: 707089941}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &707089943 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4170078133556596554, guid: c297cb396bad612419c15c8af8c901d6, type: 3}
   m_PrefabInstance: {fileID: 707089941}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &714560941
@@ -4151,14 +4149,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1043812397}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.39947, y: -21.12415, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -7.56175, y: -7.342119, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 705884628}
   - {fileID: 1778562230}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1802291055}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1057314289
 GameObject:
@@ -53091,6 +53089,39 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &1802291054
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1802291055}
+  m_Layer: 0
+  m_Name: DesativatedObjects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1802291055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1802291054}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.16228, y: -13.78203, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 707089942}
+  - {fileID: 1043812398}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1823340922
 GameObject:
   m_ObjectHideFlags: 0
@@ -55469,7 +55500,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBehaviour
   requieredEnemies: 6
-  door: {fileID: 707089943}
+  desativatedObjects: {fileID: 1802291054}
 --- !u!4 &2074537570
 Transform:
   m_ObjectHideFlags: 0
@@ -55564,8 +55595,8 @@ SceneRoots:
   - {fileID: 191001063}
   - {fileID: 1503555423}
   - {fileID: 1386666315}
-  - {fileID: 1043812398}
   - {fileID: 1903753073}
   - {fileID: 165868007}
   - {fileID: 1933051788}
   - {fileID: 562771151}
+  - {fileID: 1802291055}

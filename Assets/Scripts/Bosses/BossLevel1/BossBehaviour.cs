@@ -5,7 +5,7 @@ public class BossBehaviour : MonoBehaviour
 {
     [Header("Win Conditions")]
     [SerializeField] private int requieredEnemies = 10;
-    [SerializeField] private GameObject door;
+    [SerializeField] private GameObject desativatedObjects;
 
     private BossMovement movement;
     private BossCombat combat;
@@ -57,6 +57,6 @@ public class BossBehaviour : MonoBehaviour
         }
 
         Destroy(gameObject, 0.5f);
-        door.SetActive(false);
+        desativatedObjects.SetActive(false);
     }
 }
