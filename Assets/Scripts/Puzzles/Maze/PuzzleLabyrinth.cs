@@ -2,22 +2,26 @@ using UnityEngine;
 
 public class PuzzleLabyrinth : MonoBehaviour
 {
-    [SerializeField] GameObject[] partesLaberinto;
-    [SerializeField] GameObject guide;
+    [SerializeField] GameObject[] mazePieces;
+    [SerializeField] GameObject[] disappearingMazePieces;
     private int fase = 0;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Enemy"))
         {
-            if (fase < partesLaberinto.Length)
+            if (fase < mazePieces.Length)
             {
-                partesLaberinto[fase].SetActive(true);
-                fase++;
-
-                if (fase == 1)
-                    guide.SetActive(false);
+                mazePieces[fase].SetActive(true);
             }
+
+            if(fase < disappearingMazePieces.Length)
+            {
+                disappearingMazePieces[fase].SetActive(false);
+            }
+
+            fase++;
+
             Destroy(collision.gameObject);
         }
     }
