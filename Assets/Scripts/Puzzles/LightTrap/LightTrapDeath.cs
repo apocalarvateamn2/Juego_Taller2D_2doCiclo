@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemyLightLevel2 : MonoBehaviour
+public class LightTrapDeath : MonoBehaviour
 {
     [SerializeField] private GameObject firstCdObject;
     [SerializeField] private GameObject secondCdObject;

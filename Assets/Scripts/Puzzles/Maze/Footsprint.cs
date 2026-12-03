@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class footsprint : MonoBehaviour
+public class Footsprint : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer spriteRenderer;
 

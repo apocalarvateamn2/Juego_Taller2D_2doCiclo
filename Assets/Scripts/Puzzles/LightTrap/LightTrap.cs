@@ -89,13 +89,13 @@ public class LightTrap : MonoBehaviour
 
         MoveLightToRandomPosition();
 
-        EnemyLightLevel2 levelEvents = GetComponent<EnemyLightLevel2>();
+        LightTrapDeath levelEvents = GetComponent<LightTrapDeath>();
         levelEvents.LightNextEvent();
 
         if (requiredEnemies <= 0)
         {
             requiredEnemies = 0;
-            Destroy(door);
+            door.SetActive(false);
             timersUI.HideUI();
             objects.SetActive(false);
         }
