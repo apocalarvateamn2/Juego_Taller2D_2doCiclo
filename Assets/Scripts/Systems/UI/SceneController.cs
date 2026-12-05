@@ -1,18 +1,33 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class SceneController : MonoBehaviour
 {
     public void Play()
     {
-        SceneManager.LoadScene("Nivel 01 test01");
+        if (CheckpointManager.Instance != null)
+            CheckpointManager.Instance.ResetCheckpoint();
+
+        Fade.Instance.FadeToScene("Nivel 01 test01");
     }
+
+    public void Continue()
+    {
+        if (CheckpointManager.Instance != null)
+            CheckpointManager.Instance.FadeToLastSavedScene();
+    }
+
+    public void Restart()
+    {
+        if(CheckpointManager.Instance != null)
+        CheckpointManager.Instance.FadeToLastSavedScene();
+    }
+
     public void Credits()
     {
-        SceneManager.LoadScene("Credits");
+        Fade.Instance.FadeToScene("Credits");
     }
     public void Menu()
     {
-        SceneManager.LoadScene("Menu");
+        Fade.Instance.FadeToScene("Menu");
     }
 }

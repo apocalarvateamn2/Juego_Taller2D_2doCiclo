@@ -5,6 +5,6 @@ public class DestroyedObjects: MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("MotherHand"))
-            Destroy(gameObject);
+            Destroy(transform.parent.gameObject);
     }
 }
