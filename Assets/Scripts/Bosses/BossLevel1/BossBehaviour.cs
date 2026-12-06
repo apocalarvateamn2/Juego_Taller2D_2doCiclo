@@ -5,11 +5,18 @@ public class BossBehaviour : MonoBehaviour
 {
     [Header("Win Conditions")]
     [SerializeField] private int requieredEnemies = 10;
-    [SerializeField] private GameObject desativatedObjects;
 
+    [Header("Defeat")]
+    [SerializeField] private float fadeDuration;
+    [SerializeField] private Spawner[] spawners;
+    
+    
+    private SpriteRenderer sr;
     private BossMovement movement;
     private BossCombat combat;
     private BossEffects effects;
+
+    private CameraBossCinematic cinematic;
 
     private bool combatStarted = false;
 
@@ -20,6 +27,10 @@ public class BossBehaviour : MonoBehaviour
         combat = GetComponent<BossCombat>();
 
         effects = GetComponent<BossEffects>();
+
+        sr = GetComponentInChildren<SpriteRenderer>();
+
+        cinematic = GetComponent<CameraBossCinematic>();
     }
 
     private void Start()
@@ -53,10 +64,50 @@ public class BossBehaviour : MonoBehaviour
             else
                 yield return movement.WaitOnGround();
 
+            if (combat.enemiesCrashed >= requieredEnemies)
+            {
+                yield return cinematic.PlayFinalCinematic();
+
+                yield return Defeat();
+                yield break;
+            }
+                
             yield return movement.ReturnHand();
         }
+    }
 
-        Destroy(gameObject, 0.5f);
-        desativatedObjects.SetActive(false);
+    private IEnumerator BossDeath()
+    {
+        float timer = 0f;
+
+        Color originalColor = sr.color;
+
+        while (timer < fadeDuration)
+        {
+            timer += Time.deltaTime;
+
+            float alpha = Mathf.Lerp(1f, 0f, timer / fadeDuration);
+
+            sr.color = new Color (originalColor.r, originalColor.g, originalColor.b, alpha);
+
+            yield return null;
+        }
+
+      
+    }
+
+    private IEnumerator Defeat()
+    {
+        yield return new WaitForSeconds(0.5f);
+
+        yield return BossDeath();
+
+        foreach (Spawner spawner in spawners)
+        {
+            if(spawner != null)
+                yield return spawner.DesativatedSpawner();
+        }
+
+        Destroy(gameObject);
     }
 }

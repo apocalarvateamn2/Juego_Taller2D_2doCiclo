@@ -9,12 +9,12 @@ public class Spawner : MonoBehaviour
     [SerializeField] float distanceCheck = 0.5f;
     [SerializeField] int maxTry = 10;
 
-    void Start()
+    private void Start()
     {
         StartCoroutine(SpawnEnemy());
     }
 
-    IEnumerator SpawnEnemy()
+    private IEnumerator SpawnEnemy()
     {
         while (true)
         {
@@ -23,7 +23,7 @@ public class Spawner : MonoBehaviour
         }
     }
 
-    void TrySpawn()
+    private void TrySpawn()
     {
         for (int i = 0; i < maxTry; i++)
         {
@@ -45,6 +45,20 @@ public class Spawner : MonoBehaviour
                 return;
             }
         }
+    }
+
+    public IEnumerator DesativatedSpawner()
+    {
+        StopAllCoroutines();
+
+        GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
+
+        foreach (GameObject enemy in enemies)
+            Destroy(enemy);
+
+        yield return null;
+
+        gameObject.SetActive(false);
     }
     void OnDrawGizmosSelected()
     {

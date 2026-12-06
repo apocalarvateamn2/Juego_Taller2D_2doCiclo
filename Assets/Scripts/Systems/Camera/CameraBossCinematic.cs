@@ -7,25 +7,28 @@ public class CameraBossCinematic : MonoBehaviour
     [Header("Cameras")]
     [SerializeField] private CinemachineCamera playerCamera;
     [SerializeField] private CinemachineCamera cinematicCamera;
+    [SerializeField] private CinemachineCamera finalCamera;
 
-    [Header("Spot")]
+    [Header("CinematicElements")]
     [SerializeField] private Transform centerZoneTarget;
+    [SerializeField] private GameObject door;
 
     private BossBehaviour bossBehaviour;
     private BossMovement bossMovement;
-
     private BossEffects bossEffects;
-
     private Movement move;
-
     private bool triggered = false;
+    private bool finalCinematic = false;
+    private float finalCameraDuration = 1.5f;
+
+
 
     private void Awake()
     {
         bossBehaviour = GetComponent<BossBehaviour>();
         bossMovement = GetComponent<BossMovement>();
         bossEffects = GetComponent<BossEffects>();
-        move = FindAnyObjectByType<Movement>();
+        move = FindAnyObjectByType<Movement>(); 
     }
 
     public void TriggerCinematic()
@@ -33,16 +36,16 @@ public class CameraBossCinematic : MonoBehaviour
         if (!triggered)
         {
             triggered = true;
-            StartCoroutine(PlayCinemachineSequence());
+            StartCoroutine(PlayInitialCinematic());
         }
     }
 
-    private IEnumerator PlayCinemachineSequence()
+    private IEnumerator PlayInitialCinematic()
     {
         move.FreezePlayer();
 
         if (cinematicCamera != null && playerCamera != null)
-            cinematicCamera.Priority = 20;
+            cinematicCamera.Priority = 2;
           
         yield return new WaitForSeconds(0.5f);
 
@@ -66,5 +69,42 @@ public class CameraBossCinematic : MonoBehaviour
 
         if (bossBehaviour != null)
             bossBehaviour.StartBossCombat();
+    }
+
+    public IEnumerator PlayFinalCinematic()
+    {
+        if (finalCinematic)
+            yield break;
+
+        finalCinematic = true;
+
+        GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
+
+        foreach (GameObject enemy in enemies)
+        {
+            EnemyMovement enemymove = enemy.GetComponent<EnemyMovement>();
+
+            if (enemy != null)
+                enemymove.FreezeAll();
+        }
+
+        if (move != null) move.FreezePlayer();
+
+        if (playerCamera != null) playerCamera.Priority = 0;
+
+        if (finalCamera != null) finalCamera.Priority = 2;
+
+        yield return new WaitForSeconds(1.5f);
+
+        door.SetActive(false);
+
+        yield return new WaitForSeconds(finalCameraDuration);
+
+        
+        if (finalCamera != null) finalCamera.Priority = 0;
+
+        if (playerCamera != null) playerCamera.Priority = 1;
+
+        if (move != null) move.UnFreezePlayer();
     }
 }

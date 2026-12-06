@@ -228,7 +228,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fade
   fadePrefab: {fileID: 8876596590869414434, guid: 4322a3da64f8b264a82a8928fda76929, type: 3}
-  fadeSpeed: 1.2
+  fadeSpeed: 1.78
 --- !u!4 &191781005
 Transform:
   m_ObjectHideFlags: 0
