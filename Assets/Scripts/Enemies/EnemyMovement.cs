@@ -14,12 +14,15 @@ public class EnemyMovement : MonoBehaviour
     private Transform player;
     private Rigidbody2D rb;
     private Vector2 movement;
+    private Vector2 lastDirection = Vector2.down;
+    private Animator anim;
    
     private bool inLight = false;
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         player = GameObject.FindWithTag("Player").transform;
+        anim = GetComponent<Animator>();
     }
 
     private void Update()
@@ -28,6 +31,8 @@ public class EnemyMovement : MonoBehaviour
             movement = (player.position - transform.position).normalized;
         else
             movement = Vector2.zero;
+
+        Animation();
     }
 
     private bool CanSeePlayer()
@@ -70,6 +75,18 @@ public class EnemyMovement : MonoBehaviour
     public void UnFrezzeAll()
     {
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+    }
+
+    private void Animation()
+    {
+        bool isMoving = movement != Vector2.zero;
+
+        if (isMoving)
+            lastDirection = movement;
+
+        anim.SetFloat("LastMoveX", lastDirection.x);
+        anim.SetFloat("LastMoveY", lastDirection.y);
+            
     }
 
     private void OnDrawGizmos()
