@@ -539,7 +539,7 @@ Transform:
   m_GameObject: {fileID: 72623405}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 40.846313, y: 18.79, z: -10}
+  m_LocalPosition: {x: 40.874386, y: 18.79, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2152,6 +2152,7 @@ MonoBehaviour:
   lightObject: {fileID: 1408878581}
   linterna: {fileID: 1408878582}
   detectionArea: {fileID: 171399510}
+  environmentLightObject: {fileID: 0}
   energy: {fileID: 698580779}
 --- !u!114 &698580784
 MonoBehaviour:
@@ -2166,6 +2167,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   maxHealth: 0
+  invulnerabilityDuration: 1.5
+  flashInterval: 0.15
   lifebar: {fileID: 570290517}
 --- !u!114 &698580785
 MonoBehaviour:
@@ -2181,6 +2184,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Movement
   movement: {fileID: 2214910079560339803, guid: 36b980e64c6177b4184d0c033549e90d, type: 3}
   speed: 2.65
+  acelerationSpeed: 0
+  decelerationSpeed: 0
 --- !u!212 &698580786
 SpriteRenderer:
   serializedVersion: 2
@@ -2506,12 +2511,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10d38163fddd38c40bc0ac7a813a6db3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Puzzle3
+  requiredEnemies: 5
+  objects: {fileID: 0}
   timerInZone: 3
   timerCd: 5
   increaseTimer: 1.5
-  requiredEnemies: 5
   zone: {fileID: 775417045}
   door: {fileID: 1118069541}
+  minArea: {x: 0, y: 0}
+  maxArea: {x: 0, y: 0}
   timersUI: {fileID: 2038595578}
 --- !u!61 &775417048
 BoxCollider2D:
@@ -3619,6 +3627,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 192
   colorCd: 2
+  patrolColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1001 &1118069540
 PrefabInstance:
   m_ObjectHideFlags: 0
