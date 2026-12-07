@@ -3,6 +3,8 @@ using UnityEngine.Rendering.Universal;
 
 public class DarkZone : MonoBehaviour
 {
+    private static DarkZone activeZone;
+
     [SerializeField] private Light2D globalLight;
     [SerializeField] private float darkIntensity = 0.05f;
     [SerializeField] private float normalIntensity = 1f;
@@ -10,26 +12,33 @@ public class DarkZone : MonoBehaviour
 
     private float targetIntensity;
 
-    private void Start()
-    {
-        targetIntensity = globalLight.intensity;
-    }
-
     private void Update()
     {
+        if (activeZone != this) return;
+
         globalLight.intensity = Mathf.MoveTowards(
             globalLight.intensity, targetIntensity, transitionSpeed * Time.deltaTime);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-            targetIntensity = darkIntensity;
+        if (!collision.CompareTag("Player")) return;
+
+        activeZone = this;
+        targetIntensity = darkIntensity;
     }
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-            targetIntensity = normalIntensity;
+        if (!collision.CompareTag("Player")) return;
+        if (activeZone != this) return;
+
+        targetIntensity = normalIntensity;
+    }
+
+    private void OnDestroy()
+    {
+        if (activeZone == this)
+            activeZone = null;
     }
 }
