@@ -1,4 +1,3 @@
-using Unity.Cinemachine;
 using UnityEngine;
 
 public class CameraZonelvl201 : MonoBehaviour

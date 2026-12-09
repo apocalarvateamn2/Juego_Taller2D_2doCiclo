@@ -1,20 +1,25 @@
-    using UnityEngine;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class PauseManager : MonoBehaviour
 {
     [SerializeField] private GameObject panelPause;
+    [SerializeField] private FlashLight flashlight;
 
     public void PauseGame()
     {
         panelPause.SetActive(true);
         Time.timeScale = 0f;
+
+        flashlight.enabled = false;
     }
 
     public void ResumeGame()
     {
         panelPause.SetActive(false);
         Time.timeScale = 1f;
+
+        flashlight.enabled = true; 
     }
     public void Menu()
     {

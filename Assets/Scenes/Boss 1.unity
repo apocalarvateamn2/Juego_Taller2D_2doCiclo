@@ -1271,6 +1271,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.340101
@@ -1476,6 +1484,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.667978
@@ -2451,7 +2467,7 @@ Transform:
   m_GameObject: {fileID: 614871851}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.45, y: -7.8, z: 0}
+  m_LocalPosition: {x: -3.2, y: -4.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2468,6 +2484,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.6539826
@@ -3202,6 +3222,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
   panelPause: {fileID: 819368419}
+  flashlight: {fileID: 0}
 --- !u!114 &819368421
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3475,6 +3496,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.3853035
@@ -3692,6 +3721,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.044822
@@ -3901,6 +3938,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.237009
@@ -4633,7 +4678,7 @@ Transform:
   m_GameObject: {fileID: 1253464667}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.769995, y: -6.3100147, z: -10}
+  m_LocalPosition: {x: -3.519995, y: -2.9100146, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5090,6 +5135,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1135680892}
     m_Modifications:
+    - target: {fileID: 2375425403748087590, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.090025
@@ -5884,6 +5937,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1442028569}
     m_Modifications:
+    - target: {fileID: 5175621388196201796, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
+      propertyPath: distance
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5620117383766131222, guid: 02542c269389d9445bc0bd62d13b7eb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.344487
@@ -54769,7 +54826,7 @@ Transform:
   m_GameObject: {fileID: 1955704395}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.769995, y: -6.3100147, z: -10}
+  m_LocalPosition: {x: -3.519995, y: -2.9100146, z: -10}
   m_LocalScale: {x: 1.6402104, y: 1.6402104, z: 1.6402104}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -55124,7 +55181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31f7dd31a6fe8e2428316898e86fe33d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossBehaviour
-  requieredEnemies: 2
+  requieredEnemies: 15
   fadeDuration: 1.5
   spawners:
   - {fileID: 705884626}
