@@ -12,6 +12,9 @@ public class BossMovement : MonoBehaviour
     [SerializeField] private float chasingTime;
     [SerializeField] private float stayOnGround;
 
+    [Header("Shake")]
+    [SerializeField] private CameraShake shake;
+
     private Transform hand;
     private Transform player;
     private Transform zone;
@@ -62,6 +65,7 @@ public class BossMovement : MonoBehaviour
         }
 
         hand.position = downPosition;
+        shake.ShakeCamera();
     }
 
     public IEnumerator WaitOnGround()
