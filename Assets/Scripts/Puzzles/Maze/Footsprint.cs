@@ -10,17 +10,17 @@ public class Footsprint : MonoBehaviour
         spriteRenderer.enabled = false;
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D collision)
     {
-        if (other.CompareTag("Light"))
+        if (collision.CompareTag("Light"))
         {
             spriteRenderer.enabled = true;
         }
     }
 
-    void OnTriggerExit2D(Collider2D other)
+    void OnTriggerExit2D(Collider2D collision)
     {
-        if (other.CompareTag("Light"))
+        if (collision.CompareTag("Light"))
         {
             spriteRenderer.enabled = false;
         }

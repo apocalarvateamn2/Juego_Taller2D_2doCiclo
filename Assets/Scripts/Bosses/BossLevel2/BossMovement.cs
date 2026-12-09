@@ -8,6 +8,7 @@ public class BossController : MonoBehaviour
     [SerializeField] private FlashLight flashLight;
     [SerializeField] private GameObject boomSangre;
     [SerializeField] private GameObject bossObject;
+    [SerializeField] private GameObject doorDead;
 
     [Header ("Boss Mechanics")]
     [SerializeField] private float speed = 3f;
@@ -38,11 +39,11 @@ public class BossController : MonoBehaviour
     private void Explotar()
     {
         Instantiate(boomSangre, transform.position, Quaternion.identity);
+        Invoke(nameof(BossDead), 1f);
         bossObject.SetActive(false);
-        Invoke("Win", 1f);
     }
-    private void Win()
+    private void BossDead()
     {
-        SceneManager.LoadScene("Victory");
+        doorDead.SetActive(false);
     }
 }
