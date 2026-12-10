@@ -13,8 +13,9 @@ public class CameraBossCinematic : MonoBehaviour
     [SerializeField] private Transform centerZoneTarget;
     [SerializeField] private GameObject door;
 
-    [Header("Shake")]
+    [Header("Effects")]
     [SerializeField] private CameraShake shake;
+    [SerializeField] private Particles particle;
 
     private BossBehaviour bossBehaviour;
     private BossMovement bossMovement;
@@ -56,7 +57,15 @@ public class CameraBossCinematic : MonoBehaviour
             yield return bossEffects.Warning(centerZoneTarget.position);
 
         if (bossMovement != null && centerZoneTarget != null)
+        {
             yield return bossMovement.FallAtPositionCinematic(centerZoneTarget.position, 40f);
+
+            if (particle != null)
+            {
+                particle.transform.position = centerZoneTarget.position;
+                particle.PlayParticles();
+            }
+        }
 
         if (shake != null) shake.ShakeCamera();
 
@@ -105,7 +114,6 @@ public class CameraBossCinematic : MonoBehaviour
 
         yield return new WaitForSeconds(finalCameraDuration);
 
-        
         if (finalCamera != null) finalCamera.Priority = 0;
 
         if (playerCamera != null) playerCamera.Priority = 1;

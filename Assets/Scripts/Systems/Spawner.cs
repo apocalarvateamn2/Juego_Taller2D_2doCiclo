@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
@@ -8,6 +9,8 @@ public class Spawner : MonoBehaviour
     [SerializeField] private float distanceRandom = 1.5f;
     [SerializeField] float distanceCheck = 0.5f;
     [SerializeField] int maxTry = 10;
+
+    [SerializeField] private Particles enemyParticles;
 
     private void Start()
     {
@@ -54,8 +57,16 @@ public class Spawner : MonoBehaviour
         GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
 
         foreach (GameObject enemy in enemies)
-            Destroy(enemy);
+        {
+            Particles newParticles = Instantiate(enemyParticles, enemy.transform.position, Quaternion.identity);
 
+            newParticles.PlayParticles();
+
+            Destroy(newParticles, 0.5f);
+
+            Destroy(enemy);
+        }
+           
         yield return null;
 
         gameObject.SetActive(false);
