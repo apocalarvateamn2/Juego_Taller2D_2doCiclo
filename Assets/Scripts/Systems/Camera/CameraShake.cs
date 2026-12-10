@@ -8,6 +8,7 @@ public class CameraShake : MonoBehaviour
 
     public void ShakeCamera()
     {
+        Debug.Log("Camera Shake Activado");
         impulseSource.GenerateImpulse();
     }
 }

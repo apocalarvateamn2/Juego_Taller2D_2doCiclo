@@ -4,9 +4,10 @@ using UnityEngine.Rendering.Universal;
 
 public class BossEffects : MonoBehaviour
 {
-    [Header("Timing")]
+    [Header("Effects")]
     [SerializeField] private float warningTime;
     [SerializeField] private float stunTime;
+    [SerializeField] private ParticleSystem particles;
 
     private Transform hand;
     private Light2D zone;
@@ -66,5 +67,16 @@ public class BossEffects : MonoBehaviour
         }
 
         sr.color = original;
+    }
+
+    public void PlayParticles(Vector3 position)
+    {
+        if (particles == null)
+            return;
+
+        particles.transform.position = position + Vector3.down * 0.5f;
+
+        particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        particles.Play();
     }
 }

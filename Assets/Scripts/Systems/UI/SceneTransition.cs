@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SceneTransition : MonoBehaviour
 {
@@ -12,9 +13,11 @@ public class SceneTransition : MonoBehaviour
 
     private void ChangeScene()
     {
-        if (!string.IsNullOrEmpty(nextSceneName))
-        {
-            if(Fade.Instance != null) Fade.Instance.FadeToScene(nextSceneName);
-        }
+        if (string.IsNullOrEmpty(nextSceneName))
+            return;
+        
+        if(Fade.Instance != null) Fade.Instance.FadeToScene(nextSceneName);
+        else SceneManager.LoadScene(nextSceneName);
+        
     }
 }

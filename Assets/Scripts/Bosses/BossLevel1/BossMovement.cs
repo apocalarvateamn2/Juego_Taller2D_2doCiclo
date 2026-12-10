@@ -22,6 +22,9 @@ public class BossMovement : MonoBehaviour
     private Vector3 hitSpot;
     private Vector3 upPosition;
 
+    private BossEffects bossEffects;
+
+
     public Vector3 Hitspot => hitSpot;
 
     public void Initialize()
@@ -33,6 +36,8 @@ public class BossMovement : MonoBehaviour
 
         hitSpot = zone.position;
         upPosition = hand.position;
+
+        bossEffects = GetComponent<BossEffects>();
     }
 
     public IEnumerator Chase()
@@ -65,6 +70,10 @@ public class BossMovement : MonoBehaviour
         }
 
         hand.position = downPosition;
+
+        if (bossEffects != null)
+            bossEffects.PlayParticles(downPosition);
+
         shake.ShakeCamera();
     }
 
