@@ -418,10 +418,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Oh... you died...
+  m_text: 'The nightmare
+
+    kept you'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
+  m_sharedMaterial: {fileID: -6210880945183222480, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -445,8 +447,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 60
-  m_fontSizeBase: 60
+  m_fontSize: 52.7
+  m_fontSizeBase: 52.7
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -534,8 +536,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -190.40002, y: 62.2}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -146.28015, y: 62.199997}
+  m_SizeDelta: {x: 113.9415, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &981425943
 MonoBehaviour:
@@ -613,7 +615,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1686157610792408395, guid: 837d3d66d1fa7524e92050447db79abb, type: 3}
+  m_Sprite: {fileID: -175152956213709066, guid: d2410e5fac31bec46ba315e8cc1a3472, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -665,7 +667,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 4.2, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1038389059
@@ -690,8 +692,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Replay?
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
+  m_sharedMaterial: {fileID: -6210880945183222480, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -802,7 +804,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 4.2, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1210679306
@@ -827,8 +829,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Menu
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
+  m_sharedMaterial: {fileID: -6210880945183222480, guid: d438db7aa31d52f4aa01ed5918e3dd71, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1215,8 +1217,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 195.75528, y: 61.7175}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 154.84413, y: 61.7175}
+  m_SizeDelta: {x: 117.1976, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2106693591
 MonoBehaviour:
