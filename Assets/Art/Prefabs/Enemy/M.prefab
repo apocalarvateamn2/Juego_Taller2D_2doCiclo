@@ -201,7 +201,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -795857149
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1026148952653711211, guid: a17247947acc7a145a63c41dd5b7a99b, type: 3}
@@ -209,7 +209,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.25, y: 1.96875}
+  m_Size: {x: 1.1875, y: 1.90625}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -330,8 +330,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5183932326795962079}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0, z: -0.99997175, w: -0.00752182}
-  m_LocalPosition: {x: 0.026875658, y: 0.39064264, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0.9999717, w: -0.0075218193}
+  m_LocalPosition: {x: 0.026875746, y: 0.3906423, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -422,8 +422,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6390942029535445078}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.9999404, w: 0.010925416}
-  m_LocalPosition: {x: -1.9191697, y: 4.8457646, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0.99994034, w: 0.010925418}
+  m_LocalPosition: {x: -1.91917, y: 4.845767, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -511,6 +511,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5688087329050100121}
+  - component: {fileID: 5032474239915298040}
   m_Layer: 0
   m_Name: M
   m_TagString: Untagged
@@ -535,6 +536,28 @@ Transform:
   - {fileID: 8695623006050857686}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &5032474239915298040
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6505007665977306058}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 89e7024f71a760c4cb9f5811d419d91c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &7275608794654698364
 GameObject:
   m_ObjectHideFlags: 0
@@ -759,7 +782,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.89, y: 0.94}
+  m_Size: {x: 2.71875, y: 2.875}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
