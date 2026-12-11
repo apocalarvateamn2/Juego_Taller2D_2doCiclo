@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5050233831073221634}
   - component: {fileID: 2462379914561218741}
-  - component: {fileID: 429101192020128106}
+  - component: {fileID: 5079193138281095372}
   - component: {fileID: -3130112340957320587}
   m_Layer: 0
   m_Name: sprites Luz P 002_17
@@ -92,9 +92,9 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
---- !u!60 &429101192020128106
-PolygonCollider2D:
+  m_SpriteSortPoint: 1
+--- !u!61 &5079193138281095372
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -127,7 +127,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.016192436, y: -0.22345638}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0.84375, z: 0, w: 0.3125}
     pivot: {x: 0.5, y: 0.5}
@@ -137,34 +137,8 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 0.78125, y: -1.125}
-      - {x: 0.75, y: -0.8125}
-      - {x: 0.8125, y: -0.5625}
-      - {x: 1.0625, y: -0.1875}
-      - {x: 1.0625, y: 0.84375}
-      - {x: 0.34375, y: 1.1875}
-      - {x: -0.34375, y: 1.1875}
-      - {x: -0.40625, y: 1}
-      - {x: -0.71875, y: 0.96875}
-      - {x: -0.8125, y: 0.875}
-      - {x: -1.03125, y: 0.875}
-      - {x: -1.0625, y: 0.84375}
-      - {x: -1.0625, y: 0.0625}
-      - {x: -1.03125, y: -0.28125}
-      - {x: -0.8125, y: -0.46875}
-      - {x: -0.8125, y: -1}
-      - {x: -0.75, y: -1.1875}
-      - {x: -0.6875, y: -1.1875}
-      - {x: -0.53125, y: -1.15625}
-      - {x: -0.4375, y: -1.125}
-      - {x: -0.4375, y: -1.1875}
-      - {x: -0.15625, y: -1.1875}
-      - {x: -0.15625, y: -1}
-      - {x: 0.125, y: -1.1875}
-      - {x: 0.5625, y: -1.1875}
-  m_UseDelaunayMesh: 1
+  m_Size: {x: 1.835799, y: 1.9021816}
+  m_EdgeRadius: 0.03
 --- !u!114 &-3130112340957320587
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -180,7 +154,7 @@ MonoBehaviour:
   m_ShadowGroup: 0
   m_Priority: 0
   m_ComponentVersion: 5
-  m_HasRenderer: 0
+  m_HasRenderer: 1
   m_UseRendererSilhouette: 1
   m_CastsShadows: 1
   m_SelfShadows: 0
@@ -193,28 +167,28 @@ MonoBehaviour:
   - {x: 1.0625, y: -1.1875, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: 429101192020128106}
+  m_ShadowShape2DComponent: {fileID: 5079193138281095372}
   m_ShadowShape2DProvider:
-    rid: 5070659818420699172
+    rid: 4458660656577249367
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
       m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0.9624939, y: 1.0874939, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.1
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.1
+    m_InitialTrim: 0
   m_CastingOption: 1
-  m_PreviousTrimEdge: 0
-  m_PreviousEdgeProcessing: -1
-  m_PreviousShadowCastingSource: -1
-  m_PreviousShadowShape2DSource: {fileID: 0}
+  m_PreviousTrimEdge: 0.1
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 5079193138281095372}
   references:
     version: 2
     RefIds:
-    - rid: 5070659818420699172
+    - rid: 4458660656577249367
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
