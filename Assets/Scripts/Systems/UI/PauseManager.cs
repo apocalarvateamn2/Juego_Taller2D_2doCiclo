@@ -24,12 +24,20 @@ public class PauseManager : MonoBehaviour
     public void Menu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("Menu");
+
+        if (Fade.Instance != null)
+            Fade.Instance.FadeToScene("Menu");
+        else
+            SceneManager.LoadScene("Menu");
     }
     public void Restart()
     {
-        string actualScene = SceneManager.GetActiveScene().name;
         Time.timeScale = 1f;
-        SceneManager.LoadScene(actualScene);
+        string actualScene = SceneManager.GetActiveScene().name;
+
+        if (Fade.Instance != null)
+            Fade.Instance.FadeToScene(actualScene);
+        else
+            SceneManager.LoadScene(actualScene);
     }
 }
