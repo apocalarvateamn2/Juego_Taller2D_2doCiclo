@@ -9,6 +9,7 @@ public class BossController : MonoBehaviour
     [SerializeField] private GameObject boomSangre;
     [SerializeField] private GameObject bossObject;
     [SerializeField] private GameObject doorDead;
+    [SerializeField] private TriggerCameraBoss cameraEnd;
 
     [Header ("Boss Mechanics")]
     [SerializeField] private float speed = 3f;
@@ -41,6 +42,7 @@ public class BossController : MonoBehaviour
         Instantiate(boomSangre, transform.position, Quaternion.identity);
         Invoke(nameof(BossDead), 1f);
         bossObject.SetActive(false);
+        cameraEnd.cameraMoveEnd();
     }
     private void BossDead()
     {
