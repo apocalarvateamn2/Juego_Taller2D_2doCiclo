@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3000482297502046549}
   - component: {fileID: 2126520555123974549}
-  - component: {fileID: 4642516927275342903}
   m_Layer: 0
   m_Name: inZone
   m_TagString: Untagged
@@ -79,16 +78,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.0116837, y: 0.3841896}
   m_EdgeRadius: 0
---- !u!114 &4642516927275342903
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3019015682485447282}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 739052bd735d9444ab4c8e6231d35283, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door
-  doorBh: {fileID: 0}
