@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2303010796770824381}
   - component: {fileID: 9163665941807794657}
   - component: {fileID: 4974773648864968098}
+  - component: {fileID: 1807017902191684266}
   m_Layer: 0
   m_Name: "Cama ni\xF1o"
   m_TagString: Untagged
@@ -138,3 +139,56 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.5675217, y: 1.7261295}
   m_EdgeRadius: 0
+--- !u!114 &1807017902191684266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4268414791392498305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.ShadowCaster2D
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 0
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 00000000530a39fa032f90d039ab4826
+  m_ShapePath:
+  - {x: -1.015625, y: -1.296875, z: 0}
+  - {x: -1.015625, y: 1.2968826, z: 0}
+  - {x: 1.015625, y: 1.2968826, z: 0}
+  - {x: 1.015625, y: -1.296875, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 4974773648864968098}
+  m_ShadowShape2DProvider:
+    rid: 5070659818420699158
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.96562195, y: 1.246872, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.05
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.05
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0
+  m_PreviousEdgeProcessing: -1
+  m_PreviousShadowCastingSource: -1
+  m_PreviousShadowShape2DSource: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 5070659818420699158
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
