@@ -29,14 +29,19 @@ public class FlashLight : MonoBehaviour
     {
         LightDirection();
 
-        bool canUse = inUse && energy.HasEnergy();
+        bool canUse = inUse && energy.CanUse();
 
         lightObject.SetActive(canUse);
         environmentLightObject.SetActive(canUse);
         detectionArea.SetActive(canUse);
 
         if (canUse)
-            energy.UseEnergy();
+        {
+            bool hasEnergy = energy.UseEnergy();
+
+            if(!hasEnergy) inUse = false;
+        }
+            
         else if (!inUse)
             energy.RechargeEnergy();
     }
@@ -70,11 +75,16 @@ public class FlashLight : MonoBehaviour
 
     private void LightManagerOn(InputAction.CallbackContext context)
     {
-        inUse = true;
+        if(energy.CanUse())
+            inUse = true;
     }
 
     private void LightManagerOff(InputAction.CallbackContext context)
     {
-        inUse = false;
+        if (inUse)
+        {
+            inUse = false;
+            energy.LightOff();
+        }
     }
 }
