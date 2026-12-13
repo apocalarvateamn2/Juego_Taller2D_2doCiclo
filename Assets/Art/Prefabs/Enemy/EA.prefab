@@ -120,6 +120,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -795857149
       objectReference: {fileID: 0}
+    - target: {fileID: 8476907026966402666, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3402183746729516151, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
     m_RemovedGameObjects: []
@@ -171,7 +175,7 @@ BoxCollider2D:
   m_Offset: {x: 0.011482239, y: 0.3134842}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0}
+    pivot: {x: 0.5317854, y: 0.08402467}
     oldSize: {x: 2, y: 2}
     newSize: {x: 1, y: 2}
     adaptiveTilingThreshold: 0.5

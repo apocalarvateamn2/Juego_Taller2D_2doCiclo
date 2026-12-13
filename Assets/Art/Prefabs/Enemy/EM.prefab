@@ -132,6 +132,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -795857149
       objectReference: {fileID: 0}
+    - target: {fileID: 8476907026966402666, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3402183746729516151, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
     m_RemovedGameObjects: []
