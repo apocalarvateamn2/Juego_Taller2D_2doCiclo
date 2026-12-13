@@ -547,7 +547,7 @@ RectTransform:
   m_GameObject: {fileID: 449604069}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4066, y: 1.4066, z: 1.4066}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 232258655}
@@ -695,7 +695,7 @@ RectTransform:
   m_GameObject: {fileID: 1080699271}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4066, y: 1.4066, z: 1.4066}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1283998112}
@@ -848,7 +848,7 @@ MonoBehaviour:
   - {fileID: 1952120720}
   - {fileID: 1080699273}
   flashlight: {fileID: 1860008420}
-  flashlightOffset: {x: -120, y: 0}
+  flashlightOffset: {x: -80, y: 0}
 --- !u!4 &1174406457
 Transform:
   m_ObjectHideFlags: 0
@@ -1261,7 +1261,7 @@ GameObject:
   - component: {fileID: 1502690908}
   - component: {fileID: 1502690910}
   m_Layer: 5
-  m_Name: Image
+  m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1508,9 +1508,9 @@ RectTransform:
   m_Father: {fileID: 1434996894}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 217, y: -382.29996}
-  m_SizeDelta: {x: 158.59705, y: -987.39996}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 217, y: 227.8}
+  m_SizeDelta: {x: 86, y: 46}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1860008421
 MonoBehaviour:
@@ -1579,7 +1579,7 @@ RectTransform:
   m_GameObject: {fileID: 1952120718}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4066, y: 1.4066, z: 1.4066}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 394121221}
