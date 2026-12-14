@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1210837541767781228}
   - component: {fileID: 1158517984511505859}
   - component: {fileID: 8796665195520385462}
+  - component: {fileID: 6773697168385097043}
   m_Layer: 0
   m_Name: "ropero ni\xF1o"
   m_TagString: Untagged
@@ -126,10 +127,10 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.009765685, y: 0.14987355}
+  m_Offset: {x: -0.009765685, y: 0.37}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0.875}
-    pivot: {x: 0.51682854, y: 0.093552984}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1.5, y: 2.46875}
     newSize: {x: 1.5, y: 2.46875}
     adaptiveTilingThreshold: 0.5
@@ -138,3 +139,56 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.44, y: 0.7043899}
   m_EdgeRadius: 0.03
+--- !u!114 &6773697168385097043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690612739727690973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.ShadowCaster2D
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 00000000530a39fa032f90d039ab4826
+  m_ShapePath:
+  - {x: -0.75, y: 0, z: 0}
+  - {x: -0.75, y: 2.46875, z: 0}
+  - {x: 0.75, y: 2.46875, z: 0}
+  - {x: 0.75, y: 0, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 1158517984511505859}
+  m_ShadowShape2DProvider:
+    rid: 4458660702466343036
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0, y: 1.234375, z: 0}
+      m_Extent: {x: 0.6799927, y: 1.1643677, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.07
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.07
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.07
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 4458660702466343036
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 

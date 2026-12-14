@@ -134,7 +134,7 @@ MonoBehaviour:
     m_TrimEdge: 0.05
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.05
+    m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.05
   m_PreviousEdgeProcessing: 1
@@ -180,10 +180,10 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.29229355}
+  m_Offset: {x: 0, y: 0.94}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0.5625, z: 0, w: 0.0625}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1, y: 2.5}
     newSize: {x: 1, y: 2.5}
     adaptiveTilingThreshold: 0.5

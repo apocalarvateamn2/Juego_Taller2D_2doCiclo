@@ -127,10 +127,10 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.22828674}
+  m_Offset: {x: 0, y: 0.53}
   m_SpriteTilingProperty:
     border: {x: 0.09375, y: 0.59375, z: 0.0625, w: 0.03125}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1.625, y: 1.53125}
     newSize: {x: 1.625, y: 1.53125}
     adaptiveTilingThreshold: 0.5
@@ -167,28 +167,28 @@ MonoBehaviour:
   - {x: 0.8125, y: -0.765625, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: -6372603819478096769}
+  m_ShadowShape2DComponent: {fileID: 2401466754261768726}
   m_ShadowShape2DProvider:
-    rid: 5070659818420699141
+    rid: 4458660702466343006
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0, y: 0, z: 0}
+      m_Center: {x: 0, y: 0.765625, z: 0}
+      m_Extent: {x: 0.7424927, y: 0.6956177, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.07
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0
+    m_InitialTrim: 0.07
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.07
   m_PreviousEdgeProcessing: 1
   m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: -6372603819478096769}
+  m_PreviousShadowShape2DSource: {fileID: 2401466754261768726}
   references:
     version: 2
     RefIds:
-    - rid: 5070659818420699141
-      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+    - rid: 4458660702466343006
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

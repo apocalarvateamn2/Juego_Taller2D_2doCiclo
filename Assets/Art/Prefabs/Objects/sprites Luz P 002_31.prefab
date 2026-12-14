@@ -127,17 +127,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.009714127, y: 0.5583256}
+  m_Offset: {x: -0.009714127, y: 0.682505}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0.5625, z: 0, w: 0.09375}
-    pivot: {x: 0.51942825, y: 0.11143136}
+    pivot: {x: 0.51942825, y: 0}
     oldSize: {x: 0.5, y: 1.5}
     newSize: {x: 0.5, y: 1.984745}
     adaptiveTilingThreshold: 0.5
     drawMode: 2
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.46, y: 1.52}
+  m_Size: {x: 0.46, y: 1.2650101}
   m_EdgeRadius: 0.03
 --- !u!114 &-7709644527693754725
 MonoBehaviour:
@@ -167,28 +167,28 @@ MonoBehaviour:
   - {x: 0.24028587, y: -0.22116089, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: 8815485269652799961}
+  m_ShadowShape2DComponent: {fileID: 6216147634767284325}
   m_ShadowShape2DProvider:
-    rid: 5070659818420699143
+    rid: 4458660702466343015
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: -0.009712219, y: 0.5583267, z: 0}
-      m_Extent: {x: 0.23999786, y: 0.76999664, z: 0}
+      m_Center: {x: -0.009712219, y: 0.9923706, z: 0}
+      m_Extent: {x: 0.2299881, y: 0.97236633, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.02
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0
+    m_InitialTrim: 0.02
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.02
   m_PreviousEdgeProcessing: 1
   m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: 8815485269652799961}
+  m_PreviousShadowShape2DSource: {fileID: 6216147634767284325}
   references:
     version: 2
     RefIds:
-    - rid: 5070659818420699143
-      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+    - rid: 4458660702466343015
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

@@ -127,10 +127,10 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.013801098, y: 0.06992912}
+  m_Offset: {x: -0.013801098, y: 0.25}
   m_SpriteTilingProperty:
     border: {x: 0, y: 1.0625, z: 0, w: 0.03125}
-    pivot: {x: 0.5097151, y: 0.117907524}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1, y: 1.5}
     newSize: {x: 1, y: 1.5}
     adaptiveTilingThreshold: 0.5
@@ -138,7 +138,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.9329672, y: 0.44115067}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!114 &8847490430524309265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -154,7 +154,7 @@ MonoBehaviour:
   m_ShadowGroup: 0
   m_Priority: 0
   m_ComponentVersion: 5
-  m_HasRenderer: 0
+  m_HasRenderer: 1
   m_UseRendererSilhouette: 1
   m_CastsShadows: 1
   m_SelfShadows: 0
@@ -167,28 +167,28 @@ MonoBehaviour:
   - {x: 0.49028492, y: -0.17686081, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: 7584826549113014457}
+  m_ShadowShape2DComponent: {fileID: 7486581419022086819}
   m_ShadowShape2DProvider:
-    rid: 5070659818420699170
+    rid: 4458660702466343018
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: -0.009712219, y: 0.573143, z: 0}
-      m_Extent: {x: 0.44998932, y: 0.6999893, z: 0}
+      m_Center: {x: 0, y: 0.75, z: 0}
+      m_Extent: {x: 0.44999695, y: 0.69999695, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.05
     m_FlipX: 0
     m_FlipY: 0
     m_InitialTrim: 0.05
   m_CastingOption: 1
-  m_PreviousTrimEdge: 0
-  m_PreviousEdgeProcessing: -1
-  m_PreviousShadowCastingSource: -1
-  m_PreviousShadowShape2DSource: {fileID: 0}
+  m_PreviousTrimEdge: 0.05
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 7486581419022086819}
   references:
     version: 2
     RefIds:
-    - rid: 5070659818420699170
-      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+    - rid: 4458660702466343018
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
