@@ -8,7 +8,6 @@ public class BossCombat : MonoBehaviour
 
     [Header("Damage")]
     [SerializeField] private float freezeTime;
-
     private Transform hand;
 
     private Movement move;
@@ -39,7 +38,8 @@ public class BossCombat : MonoBehaviour
                 enemyHit = true;
                 enemiesCrashed++;
 
-                Destroy(character.gameObject);
+                if (character.TryGetComponent<EnemyMovement>(out EnemyMovement enemy)) enemy.Death();
+                else Destroy(character.gameObject);
             }
             else if (character.CompareTag("Player"))
             {

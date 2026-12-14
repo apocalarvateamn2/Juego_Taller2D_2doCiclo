@@ -93,6 +93,10 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4549351274868528518, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
+      propertyPath: enemyParticles
+      value: 
+      objectReference: {fileID: 2127696955146524804, guid: 6cb50c3c6f6d096459d3f66cfa6ac9b4, type: 3}
+    - target: {fileID: 4549351274868528518, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
       propertyPath: obstacleMask.m_Bits
       value: 1152
       objectReference: {fileID: 0}
@@ -187,7 +191,7 @@ BoxCollider2D:
   m_Offset: {x: -0.038630903, y: 0.08116436}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.53178537, y: 0.08402467}
+    pivot: {x: 0.53, y: 0.084}
     oldSize: {x: 2, y: 2}
     newSize: {x: 1, y: 2}
     adaptiveTilingThreshold: 0.5

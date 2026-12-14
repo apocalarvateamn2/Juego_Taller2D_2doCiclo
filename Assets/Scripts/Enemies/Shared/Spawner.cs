@@ -1,5 +1,4 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
@@ -9,8 +8,6 @@ public class Spawner : MonoBehaviour
     [SerializeField] private float distanceRandom = 1.5f;
     [SerializeField] float distanceCheck = 0.5f;
     [SerializeField] int maxTry = 10;
-
-    [SerializeField] private Particles enemyParticles;
 
     private void Start()
     {
@@ -58,19 +55,17 @@ public class Spawner : MonoBehaviour
 
         foreach (GameObject enemy in enemies)
         {
-            Particles newParticles = Instantiate(enemyParticles, enemy.transform.position, Quaternion.identity);
+            EnemyMovement enemyMove = enemy.GetComponent<EnemyMovement>();
 
-            newParticles.PlayParticles();
+            if (enemyMove != null) enemyMove.Death();
+            else Destroy(enemy);
 
-            Destroy(newParticles, 0.5f);
-
-            Destroy(enemy);
+            yield return null;
         }
-           
-        yield return null;
 
         gameObject.SetActive(false);
     }
+
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;

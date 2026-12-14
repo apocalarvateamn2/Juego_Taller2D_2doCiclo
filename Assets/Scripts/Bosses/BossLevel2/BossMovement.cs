@@ -1,23 +1,55 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.SceneManagement;
+
 
 public class BossController : MonoBehaviour
 {
-    [Header ("References")]
+    [Header ("BossReferences")]
     [SerializeField] private Transform player;
     [SerializeField] private FlashLight flashLight;
     [SerializeField] private GameObject boomSangre;
     [SerializeField] private GameObject bossObject;
     [SerializeField] private GameObject doorDead;
-    [SerializeField] private TriggerCameraBoss cameraEnd;
-
+  
     [Header ("Boss Mechanics")]
     [SerializeField] private float speed = 3f;
-    [SerializeField] private float crecimiento;
-    [SerializeField] private float tamañoMaximo;
+    [SerializeField] private float growing;
+    [SerializeField] private float maxSize;
+
+    [Header("Defeat")]
+    [SerializeField] private Spawner[] spawners;
+
+    [Header("Cameras")]
+    [SerializeField] private TriggerCameraBoss cameraEnd;
+    [SerializeField] private CameraShake cameraShake;
+
+    [Header("Timers")]
+    [SerializeField] private float warningTime;
+    [SerializeField] private float shakeTimer;
+    
+
+    private bool isDead = false;
+    private bool onAlert;
+
+    private float shakeCounter;
+    private SpriteRenderer sr;
+
+    private void Awake()
+    {
+        sr = bossObject.GetComponent<SpriteRenderer>();
+    }
 
 
     private void Update()
+    {
+        if (isDead) return;
+
+        MovementBoss();
+
+        if (onAlert) WarningBoss();
+    }
+
+    private void MovementBoss()
     {
         if (flashLight.IsOn)
         {
@@ -26,26 +58,95 @@ public class BossController : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (isDead) return;
+
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            Destroy(collision.gameObject);
-            transform.localScale += new Vector3(crecimiento, crecimiento, 0f);
+            if (collision.gameObject.TryGetComponent<EnemyMovement>(out EnemyMovement enemy)) enemy.Death();
+            else Destroy(collision.gameObject);
 
-            if (transform.localScale.x >= tamañoMaximo)
-            {
-                Explotar();
-            }
+            GrowBoss();
+            CheckWarning();
+            CheckDeath();
         }
     }
-    private void Explotar()
+
+    private void GrowBoss()
+    {
+        transform.localScale += new Vector3(growing, growing, 0f);
+    }
+
+    private void CheckWarning()
+    {
+        if (!onAlert && transform.localScale.x >= maxSize * warningTime) onAlert = true;
+    }
+
+    private void WarningBoss()
+    {
+        WarningColor(Time.time);
+        ShakeWarning();
+    }
+
+    private void WarningColor(float t)
+    {
+        float bright = Mathf.PingPong(t * 3f, 1f);
+
+        sr.color = Color.Lerp(Color.white, Color.red, bright);
+    }
+
+    private void ShakeWarning()
+    {
+        shakeCounter += Time.deltaTime;
+
+        if(shakeCounter >= shakeTimer)
+        {
+            cameraShake.ShakeCamera();
+            shakeCounter = 0;
+
+            UpdateShakeSpeed();
+        }
+    }
+
+    private void UpdateShakeSpeed()
+    {
+        if (transform.localScale.x >= maxSize * 0.95f) shakeTimer = 1f;
+        else if (transform.localScale.x >= maxSize * 0.85f) shakeTimer = 1.4f;
+    }
+
+    private void CheckDeath()
+    {
+        if (transform.localScale.x >= maxSize) Death();
+    }
+    private void Death()
+    {
+        if (isDead) return;
+
+        isDead = true;
+
+        StartCoroutine(DeathSequence());
+    }
+
+    private IEnumerator DeathSequence()
     {
         Instantiate(boomSangre, transform.position, Quaternion.identity);
-        Invoke(nameof(BossDead), 1f);
+
         bossObject.SetActive(false);
-        cameraEnd.cameraMoveEnd();
+
+        yield return new WaitForSeconds(1);
+
+        cameraEnd.CameraMoveEnd();
+
+        yield return new WaitForSeconds(2);
+
+        StartCoroutine(Defeat());
     }
-    private void BossDead()
+    private IEnumerator Defeat()
     {
+        foreach (Spawner spawner in spawners)
+        {
+            if (spawner != null) yield return spawner.DesativatedSpawner();
+        }
+
         doorDead.SetActive(false);
     }
 }

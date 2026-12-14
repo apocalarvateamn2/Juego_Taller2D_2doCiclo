@@ -9,6 +9,8 @@ public class EnemyMovement : MonoBehaviour
     [Header("Detection")]
     [SerializeField] private LayerMask obstacleMask;
 
+    [Header("Death")]
+    [SerializeField] Particles enemyParticles;
     public EnemyColor.EmyColor color;
 
     private Transform player;
@@ -75,6 +77,31 @@ public class EnemyMovement : MonoBehaviour
     public void UnFrezzeAll()
     {
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+    }
+
+    public void Death()
+    {
+        Debug.Log("Death ejecutado");
+        SpawnParticles();
+        Destroy(gameObject);
+    }
+
+    private void SpawnParticles()
+    {
+        if (enemyParticles == null)
+        {
+            Debug.LogError("EnemyParticles no está asignado");
+            return;
+        }
+       
+
+        Particles newParticles = Instantiate(enemyParticles, transform.position, Quaternion.identity);
+
+        Debug.Log("Partículas instanciadas");
+
+        newParticles.PlayParticles();
+
+        Destroy(newParticles.gameObject, 2f);
     }
 
     private void Animation()
