@@ -11,6 +11,7 @@ public class BossCombat : MonoBehaviour
 
     [Header("Sounds")]
     [SerializeField] private AudioSource bossSource;
+    [SerializeField] private AudioClip enemyCrushSound;
     private Transform hand;
 
     private Movement move;
@@ -53,6 +54,8 @@ public class BossCombat : MonoBehaviour
                 StartCoroutine(PlayerCrash());
             }
         }
+
+        if (enemyHit && bossSource != null && enemyCrushSound != null) bossSource.PlayOneShot(enemyCrushSound);
 
         return enemyHit;
     }

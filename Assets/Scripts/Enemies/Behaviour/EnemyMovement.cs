@@ -141,6 +141,8 @@ public class EnemyMovement : MonoBehaviour
     private void SpawnParticles()
     {
         if (enemyParticles == null) return;
+
+        enemyAudio.PlayDeath();
       
         Particles newParticles = Instantiate(enemyParticles, transform.position, Quaternion.identity);
 

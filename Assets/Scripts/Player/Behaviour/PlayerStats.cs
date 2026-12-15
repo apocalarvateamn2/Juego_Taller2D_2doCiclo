@@ -15,8 +15,16 @@ public class PlayerStats : MonoBehaviour
     [Header ("UI")]
     [SerializeField] private Image lifebar;
 
+    [Header("Sounds")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip fearSound;
+    [SerializeField] private AudioClip deathSound;
+    [SerializeField] private float breathingDuration = 1f;
+
     private float currentHealth;
     private bool isInvulnerable = false;
+    private bool isDying = false;
+
 
     private SpriteRenderer sr;
 
@@ -36,7 +44,7 @@ public class PlayerStats : MonoBehaviour
 
     public void HealthLoss (float damage)
     {
-        if (isInvulnerable) return;
+        if (isInvulnerable || isDying) return;
 
         currentHealth -= damage;
         CheckStatus();
@@ -46,6 +54,7 @@ public class PlayerStats : MonoBehaviour
     {
         if (currentHealth <= 0)
         {
+            isDying = true;
             StartCoroutine(Die());
         }
         else
@@ -63,12 +72,21 @@ public class PlayerStats : MonoBehaviour
     IEnumerator Die()
     {
         gameObject.GetComponent<Movement>().FreezePlayer();
-        yield return new WaitForSeconds(0.5f);
+
+        audioSource.Stop();
+        audioSource.loop = false;
+
+        if(deathSound != null) audioSource.PlayOneShot(deathSound);
+
+        yield return new WaitForSeconds(1f);
+
         SpriteRenderer[] sprites = GetComponentsInChildren<SpriteRenderer>();
+
         foreach (SpriteRenderer sprite in sprites)
         {
             sprite.enabled = false;
         }
+
         yield return new WaitForSeconds(0.5f);
 
         Restart();
@@ -79,6 +97,10 @@ public class PlayerStats : MonoBehaviour
         isInvulnerable = true;
 
         Color originalColor = sr.color;
+
+        audioSource.clip = fearSound;
+        audioSource.loop = true;
+        audioSource.Play();
 
         float elapsed = 0f;
 
@@ -92,6 +114,11 @@ public class PlayerStats : MonoBehaviour
 
             elapsed += flashInterval;
         }
+
+        yield return new WaitForSeconds(breathingDuration);
+
+        audioSource.Stop();
+        audioSource.loop = false;
 
         sr.color = originalColor;
 

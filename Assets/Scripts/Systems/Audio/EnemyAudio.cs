@@ -17,19 +17,23 @@ public class EnemyAudio : MonoBehaviour
     [Range(0f, 1f)]
     [SerializeField] private float chaseVolume;
 
+
+    [Range(0f, 1f)]
+    [SerializeField] private float deathVolume;
+
     private Coroutine detection;
     private Coroutine fade;
 
 
     private void StopCoroutines()
     {
-        if(detection != null)
+        if (detection != null)
         {
             StopCoroutine(detection);
             detection = null;
         }
 
-        if(fade != null)
+        if (fade != null)
         {
             StopCoroutine(fade);
             fade = null;
@@ -39,7 +43,7 @@ public class EnemyAudio : MonoBehaviour
     {
         StopCoroutines();
 
-        if(audioSource.clip != sounds[index] || !audioSource.isPlaying)
+        if (audioSource.clip != sounds[index] || !audioSource.isPlaying)
         {
             audioSource.Stop();
             audioSource.clip = sounds[index];
@@ -60,6 +64,13 @@ public class EnemyAudio : MonoBehaviour
     public void PlayChase()
     {
         PlayLoop(1);
+    }
+
+    public void PlayDeath()
+    {
+        StopAllCoroutines();
+
+        AudioSource.PlayClipAtPoint(sounds[2], transform.position, deathVolume);
     }
     public void StopAudio()
     {
