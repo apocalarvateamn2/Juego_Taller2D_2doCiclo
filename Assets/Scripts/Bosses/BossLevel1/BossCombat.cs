@@ -8,6 +8,9 @@ public class BossCombat : MonoBehaviour
 
     [Header("Damage")]
     [SerializeField] private float freezeTime;
+
+    [Header("Sounds")]
+    [SerializeField] private AudioSource bossSource;
     private Transform hand;
 
     private Movement move;
@@ -28,6 +31,8 @@ public class BossCombat : MonoBehaviour
     public bool Crash()
     {
         bool enemyHit = false;
+
+        if (bossSource != null) bossSource.Play();
 
         Collider2D[] characters = Physics2D.OverlapBoxAll(hand.position, hitBoxSize, 0f);
 

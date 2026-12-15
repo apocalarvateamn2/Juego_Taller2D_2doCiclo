@@ -16,6 +16,8 @@ public class CameraBossCinematic : MonoBehaviour
     [Header("Effects")]
     [SerializeField] private CameraShake shake;
     [SerializeField] private Particles particle;
+    [SerializeField] private AudioSource openDoor;
+    [SerializeField] private AudioSource handImpact;
 
     private BossBehaviour bossBehaviour;
     private BossMovement bossMovement;
@@ -58,7 +60,9 @@ public class CameraBossCinematic : MonoBehaviour
 
         if (bossMovement != null && centerZoneTarget != null)
         {
-            yield return bossMovement.FallAtPositionCinematic(centerZoneTarget.position, 40f);
+            if (handImpact != null) handImpact.Play();
+
+            yield return bossMovement.FallAtPositionCinematic(centerZoneTarget.position, 70f);
 
             if (particle != null)
             {
@@ -109,6 +113,8 @@ public class CameraBossCinematic : MonoBehaviour
         if (finalCamera != null) finalCamera.Priority = 2;
 
         yield return new WaitForSeconds(1.5f);
+
+        if (openDoor != null) openDoor.Play();
 
         door.SetActive(false);
 

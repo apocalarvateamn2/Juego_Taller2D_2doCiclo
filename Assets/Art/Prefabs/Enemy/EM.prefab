@@ -320,5 +320,5 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 22f3ce7a1a4554446b8425b630266339, type: 3}
   - {fileID: 8300000, guid: c5e84dbc13535b546b6777367a4d9640, type: 3}
   fadeDuration: 0.8
-  detectionVolume: 0.3
+  detectionVolume: 0.2
   chaseVolume: 0.15

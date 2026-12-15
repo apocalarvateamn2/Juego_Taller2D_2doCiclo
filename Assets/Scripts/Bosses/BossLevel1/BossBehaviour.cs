@@ -10,7 +10,6 @@ public class BossBehaviour : MonoBehaviour
     [SerializeField] private float fadeDuration;
     [SerializeField] private Spawner[] spawners;
     
-    
     private SpriteRenderer sr;
     private BossMovement movement;
     private BossCombat combat;
@@ -92,8 +91,6 @@ public class BossBehaviour : MonoBehaviour
 
             yield return null;
         }
-
-      
     }
 
     private IEnumerator Defeat()

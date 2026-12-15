@@ -26,8 +26,6 @@ public class LightTrap : MonoBehaviour
 
     [Header("Sounds")]
     [SerializeField] private AudioSource doorAudio;
-    [SerializeField] private AudioClip openSound;
-
     private float initialTimerCd;
     private bool isInside = false;
     private bool inCd = false;
@@ -100,7 +98,7 @@ public class LightTrap : MonoBehaviour
         {
             requiredEnemies = 0;
 
-            if (doorAudio != null && openSound != null) doorAudio.PlayOneShot(openSound);
+            if (doorAudio != null) doorAudio.Play();
 
             door.SetActive(false);
             timersUI.HideUI();
