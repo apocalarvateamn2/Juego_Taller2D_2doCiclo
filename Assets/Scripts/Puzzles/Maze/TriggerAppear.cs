@@ -2,8 +2,14 @@ using UnityEngine;
 
 public class TriggerAppear : MonoBehaviour
 {
+    [Header("Objects")]
     [SerializeField] GameObject[] activatedObject;
     [SerializeField] GameObject[] desativatedObject;
+
+    [Header("Sounds")]
+    [SerializeField] private AudioSource doorAudio;
+    [SerializeField] private AudioClip openSound;
+    [SerializeField] private AudioClip closeSound;
 
     private bool alreadyActivated;
 
@@ -17,12 +23,29 @@ public class TriggerAppear : MonoBehaviour
 
             foreach (GameObject obj in activatedObject)
             {
-                if (obj != null) obj.SetActive(true);
+                if (obj != null)
+                {
+                    obj.SetActive(true);
+
+                    if (obj.CompareTag("Door"))
+                    {
+                        if(doorAudio != null && closeSound != null) doorAudio.PlayOneShot(closeSound);
+                    }
+                      
+                }
             }
 
             foreach (GameObject obj in desativatedObject)
             {
-                if (obj != null) obj.SetActive(false);
+                if (obj != null)
+                {
+                    if (obj.CompareTag("Door"))
+                    {
+                        if(doorAudio != null && openSound != null) doorAudio.PlayOneShot(openSound);
+                    }
+
+                    obj.SetActive(false);
+                }
             }
         }
     }

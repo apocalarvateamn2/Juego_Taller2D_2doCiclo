@@ -10,8 +10,6 @@ public class Buttons : MonoBehaviour
     private int objectsOnButton = 0;
 
     public bool isOnButton => objectsOnButton > 0 || isActivated;
-  
-    private float moveSpeed;
 
     private bool CanActivate(Collider2D collision)
     {

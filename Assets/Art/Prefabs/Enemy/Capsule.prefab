@@ -141,6 +141,8 @@ MonoBehaviour:
   obstacleMask:
     serializedVersion: 2
     m_Bits: 0
+  idleDistance: 9
+  enemyParticles: {fileID: 0}
   color: 3
 --- !u!114 &-7192324351390421629
 MonoBehaviour:

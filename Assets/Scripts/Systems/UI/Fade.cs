@@ -67,6 +67,8 @@ public class Fade : MonoBehaviour
 
         group.alpha = 1;
 
+        AudioListener.pause = false;
+
         SceneManager.LoadScene(sceneToLoad);
 
         yield return null;

@@ -10,8 +10,14 @@ public class PuzzleImageController : MonoBehaviour
 
     [SerializeField] private GameObject finalDoor;
 
+    [Header("Sounds")]
+    [SerializeField] private AudioSource doorAudio;
+    [SerializeField] private AudioClip openDoor;
+
     private static bool[] completed;
     private bool[] doorWasActivated;
+
+    private bool finalDoorOpened;
 
     private void Start()
     {
@@ -55,6 +61,13 @@ public class PuzzleImageController : MonoBehaviour
             if (!completed[i]) return;
         }
 
-        finalDoor.SetActive(false);
+        if (!finalDoorOpened)
+        {
+            finalDoorOpened = true;
+
+            if (doorAudio != null && openDoor != null) doorAudio.PlayOneShot(openDoor);
+
+            finalDoor.SetActive(false);
+        }
     }
 }

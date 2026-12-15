@@ -8,6 +8,7 @@ TagManager:
   - Light
   - MotherHand
   - CameraShake
+  - Door
   layers:
   - Default
   - TransparentFX

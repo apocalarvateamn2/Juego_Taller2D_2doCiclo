@@ -18,21 +18,54 @@ public class EnemyMovement : MonoBehaviour
     private Vector2 movement;
     private Vector2 lastDirection = Vector2.down;
     private Animator anim;
+    private EnemyAudio enemyAudio;
+
+    private bool wasSeeingPlayer = false;
    
     private bool inLight = false;
+
+    private bool wasInLight = false;
+
+    private bool isOnButton = false;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         player = GameObject.FindWithTag("Player").transform;
         anim = GetComponent<Animator>();
+
+        enemyAudio = GetComponent<EnemyAudio>();
     }
 
     private void Update()
     {
-        if (!inLight && CanSeePlayer())
+        if (OnButton()) return;
+
+        DetectPlayer();
+    }
+
+    private void DetectPlayer()
+    {
+        bool canSeePlayer = !inLight && CanSeePlayer();
+
+        if (inLight) movement = Vector2.zero;
+        else if (canSeePlayer)
+        {
+            if (!wasSeeingPlayer) enemyAudio.PlayerDetection();
+            else if (wasInLight) enemyAudio.PlayChase();
+
             movement = (player.position - transform.position).normalized;
+        }
         else
+        {
             movement = Vector2.zero;
+
+            if (wasSeeingPlayer) enemyAudio.StopAudio();
+        }
+
+        if (!inLight) wasSeeingPlayer = canSeePlayer;
+
+        wasInLight = inLight;
 
         Animation();
     }
@@ -53,6 +86,7 @@ public class EnemyMovement : MonoBehaviour
         if (collision.CompareTag("Light"))
         {
             inLight = true;
+            enemyAudio.StopAudio();
         }
     }
 
@@ -69,13 +103,31 @@ public class EnemyMovement : MonoBehaviour
         rb.MovePosition(rb.position +  movement * speed * Time.deltaTime);
     }
 
+    private bool OnButton()
+    {
+        if (isOnButton)
+        {
+            movement = Vector2.zero;
+            Animation();
+            return true;
+        }
+
+        return false;
+    }
+
     public void FreezeAll()
     {
+        isOnButton = true;
+        movement = Vector2.zero;
+
+        enemyAudio.StopAudio();
+
         rb.constraints = RigidbodyConstraints2D.FreezeAll;
     }
 
     public void UnFrezzeAll()
     {
+        isOnButton = false;
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
     }
 

@@ -10,6 +10,7 @@ public class PauseManager : MonoBehaviour
     {
         panelPause.SetActive(true);
         Time.timeScale = 0f;
+        AudioListener.pause = true;
 
         flashlight.enabled = false;
     }
@@ -18,6 +19,7 @@ public class PauseManager : MonoBehaviour
     {
         panelPause.SetActive(false);
         Time.timeScale = 1f;
+        AudioListener.pause = false;
 
         flashlight.enabled = true; 
     }
