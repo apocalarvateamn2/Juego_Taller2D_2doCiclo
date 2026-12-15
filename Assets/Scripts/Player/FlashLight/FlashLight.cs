@@ -15,6 +15,11 @@ public class FlashLight : MonoBehaviour
     [Header("Energy")]
     [SerializeField] private FlashLightEnergy energy;
 
+    [Header("Sounds")]
+    [SerializeField] private AudioSource flashlightSource;
+    [SerializeField] private AudioClip turnOn;
+    [SerializeField] private AudioClip turnOff;
+
     private Movement move;
     private bool inUse = false;
 
@@ -75,8 +80,12 @@ public class FlashLight : MonoBehaviour
 
     private void LightManagerOn(InputAction.CallbackContext context)
     {
-        if(energy.CanUse())
+        if (energy.CanUse())
+        {
             inUse = true;
+            flashlightSource.PlayOneShot(turnOn);
+        }
+            
     }
 
     private void LightManagerOff(InputAction.CallbackContext context)
@@ -85,6 +94,7 @@ public class FlashLight : MonoBehaviour
         {
             inUse = false;
             energy.LightOff();
+            flashlightSource.PlayOneShot(turnOff);
         }
     }
 }

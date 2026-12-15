@@ -13,7 +13,6 @@ public class Movement : MonoBehaviour
 
     [Header("Sounds")]
     [SerializeField] private AudioSource walkAudio;
-    [SerializeField] private AudioClip walk;
 
     private Transform flashlight;
     private Vector2 direction;
@@ -67,7 +66,6 @@ public class Movement : MonoBehaviour
         {
             if (!walkAudio.isPlaying)
             {
-                walkAudio.clip = walk;
                 walkAudio.loop = true;
                 walkAudio.Play();
             }

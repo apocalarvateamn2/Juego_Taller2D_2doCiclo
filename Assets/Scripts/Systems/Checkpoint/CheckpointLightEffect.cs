@@ -3,6 +3,8 @@ using UnityEngine.Rendering.Universal;
 
 public class CheckpointLightEffect : MonoBehaviour
 {
+    [Header("Sound")]
+    [SerializeField] private AudioSource checkpointSource;
     private Light2D checkpointLight;
 
     private float timer;
@@ -16,6 +18,9 @@ public class CheckpointLightEffect : MonoBehaviour
     public void ActivatedEffect()
     {
         checkpointLight.enabled = true;
+
+        if (checkpointSource != null) checkpointSource.Play();
+
         enabled = true;
     }
     private void Update()

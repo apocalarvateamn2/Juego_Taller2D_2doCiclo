@@ -140,16 +140,9 @@ public class EnemyMovement : MonoBehaviour
 
     private void SpawnParticles()
     {
-        if (enemyParticles == null)
-        {
-            Debug.LogError("EnemyParticles no está asignado");
-            return;
-        }
-       
-
+        if (enemyParticles == null) return;
+      
         Particles newParticles = Instantiate(enemyParticles, transform.position, Quaternion.identity);
-
-        Debug.Log("Partículas instanciadas");
 
         newParticles.PlayParticles();
 
