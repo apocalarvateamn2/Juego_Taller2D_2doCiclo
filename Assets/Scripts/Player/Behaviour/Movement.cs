@@ -11,6 +11,10 @@ public class Movement : MonoBehaviour
     [SerializeField] private float acelerationSpeed;
     [SerializeField] private float decelerationSpeed;
 
+    [Header("Sounds")]
+    [SerializeField] private AudioSource walkAudio;
+    [SerializeField] private AudioClip walk;
+
     private Transform flashlight;
     private Vector2 direction;
     private Vector2 lastDirection = Vector2.down;
@@ -28,6 +32,7 @@ public class Movement : MonoBehaviour
         direction = movement.action.ReadValue<Vector2>();
 
         Animation();
+        PlayStep();
     }
     private void FixedUpdate()
     {
@@ -52,6 +57,22 @@ public class Movement : MonoBehaviour
         anim.SetFloat("LastMoveY", lastDirection.y);
 
         anim.SetBool("IsMoving", isMoving);
+    }
+
+    private void PlayStep()
+    {
+        bool isMoving = direction != Vector2.zero;
+
+        if (isMoving)
+        {
+            if (!walkAudio.isPlaying)
+            {
+                walkAudio.clip = walk;
+                walkAudio.loop = true;
+                walkAudio.Play();
+            }
+        }
+        else walkAudio.Stop();
     }
 
     public void FreezePlayer()
