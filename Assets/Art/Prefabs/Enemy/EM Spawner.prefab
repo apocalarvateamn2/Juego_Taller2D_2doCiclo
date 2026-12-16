@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7515669569955713088, guid: abb80ef35e8a4e746b7d5998cc4ef051, type: 3}
+      propertyPath: detectionVolume
+      value: 0.1
+      objectReference: {fileID: 0}
     - target: {fileID: 9017935231866421124, guid: abb80ef35e8a4e746b7d5998cc4ef051, type: 3}
       propertyPath: m_Name
       value: EM Spawner
