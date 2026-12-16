@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
+using System.Collections;
 
 public class DarkZone : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class DarkZone : MonoBehaviour
     [SerializeField] private float darkIntensity = 0.05f;
     [SerializeField] private float normalIntensity = 1f;
     [SerializeField] private float transitionSpeed = 1f;
+    [SerializeField] private AudioSource audioSource;
 
     private float targetIntensity;
 
@@ -33,7 +35,19 @@ public class DarkZone : MonoBehaviour
         if (!collision.CompareTag("Player")) return;
         if (activeZone != this) return;
 
+        StartCoroutine(DesactivatedZone());
+    }
+
+    private IEnumerator DesactivatedZone()
+    {
         targetIntensity = normalIntensity;
+
+        audioSource.Play();
+
+        while (globalLight.intensity < normalIntensity) yield return null; 
+
+        activeZone = null;
+        gameObject.SetActive(false);
     }
 
     private void OnDestroy()
