@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: df8fc654287996343b865ffe3cbb1fc2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1415640178865582805
+    second: Main screen menu 03_0
+  - first:
+      213: -7419019514054674373
+    second: Main screen menu 03_1
+  - first:
+      213: -2556057639497356290
+    second: Main screen menu 03_2
+  - first:
+      213: 7462483088376144699
+    second: Main screen menu 03_3
+  - first:
+      213: -4758764176268063161
+    second: Main screen menu 03_4
+  - first:
+      213: -4022722004596948455
+    second: Main screen menu 03_5
+  - first:
+      213: -1834413385437905355
+    second: Main screen menu 03_6
+  - first:
+      213: 5614838257755167490
+    second: Main screen menu 03_7
+  - first:
+      213: 5546983093749923522
+    second: Main screen menu 03_8
+  - first:
+      213: 7873208270269896178
+    second: Main screen menu 03_9
+  - first:
+      213: -6035821384030781038
+    second: Main screen menu 03_10
+  - first:
+      213: 4886192367744360016
+    second: Main screen menu 03_11
+  - first:
+      213: -1805299164326369874
+    second: Main screen menu 03_12
+  - first:
+      213: -5410045956158894774
+    second: Main screen menu 03_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Main screen menu 03_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d42f8f1c2aa5ce0800000000000000
+      internalID: -1415640178865582805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_1
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3874134f095a0990800000000000000
+      internalID: -7419019514054674373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_2
+      rect:
+        serializedVersion: 2
+        x: 3869
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb26549e1f078cd0800000000000000
+      internalID: -2556057639497356290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_3
+      rect:
+        serializedVersion: 2
+        x: 5799
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b332509b4d0109760800000000000000
+      internalID: 7462483088376144699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_4
+      rect:
+        serializedVersion: 2
+        x: 7729
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e00b7d13975fdb0800000000000000
+      internalID: -4758764176268063161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_5
+      rect:
+        serializedVersion: 2
+        x: 9659
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9120add66ab6c28c0800000000000000
+      internalID: -4022722004596948455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_6
+      rect:
+        serializedVersion: 2
+        x: 11589
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e70cdbebada86e0800000000000000
+      internalID: -1834413385437905355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_7
+      rect:
+        serializedVersion: 2
+        x: 13519
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b15c095a9ebed40800000000000000
+      internalID: 5614838257755167490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_8
+      rect:
+        serializedVersion: 2
+        x: 15449
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cebf0e0cb7dafc40800000000000000
+      internalID: 5546983093749923522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_9
+      rect:
+        serializedVersion: 2
+        x: 17379
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5da103531434d60800000000000000
+      internalID: 7873208270269896178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_10
+      rect:
+        serializedVersion: 2
+        x: 19309
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291832d2e647c3ca0800000000000000
+      internalID: -6035821384030781038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_11
+      rect:
+        serializedVersion: 2
+        x: 21239
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e90aff11e3fc340800000000000000
+      internalID: 4886192367744360016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_12
+      rect:
+        serializedVersion: 2
+        x: 23169
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5640599f942f6e0800000000000000
+      internalID: -1805299164326369874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main screen menu 03_13
+      rect:
+        serializedVersion: 2
+        x: 25099
+        y: 9
+        width: 1922
+        height: 1082
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d4c94ddd7abe4b0800000000000000
+      internalID: -5410045956158894774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Main screen menu 03_0: -1415640178865582805
+      Main screen menu 03_1: -7419019514054674373
+      Main screen menu 03_10: -6035821384030781038
+      Main screen menu 03_11: 4886192367744360016
+      Main screen menu 03_12: -1805299164326369874
+      Main screen menu 03_13: -5410045956158894774
+      Main screen menu 03_2: -2556057639497356290
+      Main screen menu 03_3: 7462483088376144699
+      Main screen menu 03_4: -4758764176268063161
+      Main screen menu 03_5: -4022722004596948455
+      Main screen menu 03_6: -1834413385437905355
+      Main screen menu 03_7: 5614838257755167490
+      Main screen menu 03_8: 5546983093749923522
+      Main screen menu 03_9: 7873208270269896178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
