@@ -9,7 +9,10 @@ public class BossBehaviour : MonoBehaviour
     [Header("Defeat")]
     [SerializeField] private float fadeDuration;
     [SerializeField] private Spawner[] spawners;
-    
+
+    [Header("Music")]
+    [SerializeField] private BossMusic bossMusic;
+   
     private SpriteRenderer sr;
     private BossMovement movement;
     private BossCombat combat;
@@ -95,7 +98,7 @@ public class BossBehaviour : MonoBehaviour
 
     private IEnumerator Defeat()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return bossMusic.ReturnToAmbientMusic();
 
         yield return BossDeath();
 
@@ -107,4 +110,6 @@ public class BossBehaviour : MonoBehaviour
 
         Destroy(gameObject);
     }
+
+   
 }

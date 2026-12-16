@@ -3,7 +3,9 @@ using UnityEngine;
 public class BossDetection : MonoBehaviour
 {
     [SerializeField] private GameObject spawns;
+    [SerializeField] private BossMusic bossMusic;
     private CameraBossCinematic cinematicController;
+ 
 
     private void Awake()
     {
@@ -19,9 +21,10 @@ public class BossDetection : MonoBehaviour
                 cinematicController.TriggerCinematic();
                 spawns.SetActive(true);
             }
-                
-        }
 
-        gameObject.SetActive(false);
+            if (bossMusic != null) bossMusic.ChangeToBossMusic();
+
+            gameObject.SetActive(false);
+        }
     }
 }

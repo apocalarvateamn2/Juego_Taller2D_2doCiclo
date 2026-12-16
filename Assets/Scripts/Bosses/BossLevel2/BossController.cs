@@ -25,19 +25,21 @@ public class BossController : MonoBehaviour
     [Header("Timers")]
     [SerializeField] private float warningTime;
     [SerializeField] private float shakeTimer;
-    
 
+    [Header("Music")]
+    [SerializeField] private BossMusic bossMusic;
+   
     private bool isDead = false;
     private bool onAlert;
-
     private float shakeCounter;
     private SpriteRenderer sr;
+    private Animator anim;
 
     private void Awake()
     {
         sr = bossObject.GetComponent<SpriteRenderer>();
+        anim = bossObject.GetComponent<Animator>();
     }
-
 
     private void Update()
     {
@@ -52,15 +54,21 @@ public class BossController : MonoBehaviour
     {
         if (flashLight.IsOn)
         {
+            anim.SetBool("Walk", true);
             transform.position = Vector2.MoveTowards(transform.position, player.position, speed * Time.deltaTime);
         }
+        else anim.SetBool("Walk", false);
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (isDead) return;
 
+        if(collision.gameObject.CompareTag("Player")) anim.SetTrigger("Eat");
+
         if (collision.gameObject.CompareTag("Enemy"))
         {
+            anim.SetTrigger("Eat");
+
             if (collision.gameObject.TryGetComponent<EnemyMovement>(out EnemyMovement enemy)) enemy.Death();
             else Destroy(collision.gameObject);
 
@@ -141,6 +149,8 @@ public class BossController : MonoBehaviour
     }
     private IEnumerator Defeat()
     {
+        yield return bossMusic.ReturnToAmbientMusic();
+
         foreach (Spawner spawner in spawners)
         {
             if (spawner != null) yield return spawner.DesativatedSpawner();

@@ -11,6 +11,9 @@ public class TriggerAppear : MonoBehaviour
     [SerializeField] private AudioClip openSound;
     [SerializeField] private AudioClip closeSound;
 
+    [Header("Boss Music")]
+    [SerializeField] private BossMusic bossMusic;
+
     private bool alreadyActivated;
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -47,6 +50,8 @@ public class TriggerAppear : MonoBehaviour
                     obj.SetActive(false);
                 }
             }
+
+            if (bossMusic != null) bossMusic.ChangeToBossMusic();
         }
     }
 }
