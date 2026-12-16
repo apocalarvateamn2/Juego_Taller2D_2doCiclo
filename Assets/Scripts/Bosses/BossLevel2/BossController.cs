@@ -55,6 +55,11 @@ public class BossController : MonoBehaviour
         if (flashLight.IsOn)
         {
             anim.SetBool("Walk", true);
+            Vector2 direction = player.position - transform.position;
+
+            float angle = Vector2.SignedAngle(Vector2.down, direction);
+            transform.rotation = Quaternion.Euler(0,0,angle);
+
             transform.position = Vector2.MoveTowards(transform.position, player.position, speed * Time.deltaTime);
         }
         else anim.SetBool("Walk", false);

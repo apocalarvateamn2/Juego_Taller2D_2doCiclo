@@ -9,6 +9,9 @@ public class Fade : MonoBehaviour
     [Header ("Fade")]
     [SerializeField] private GameObject fadePrefab;
     [SerializeField] private float fadeSpeed;
+
+    [Header("Audio")]
+    [SerializeField] private float audioFadeDuration = 1.5f;
     private CanvasGroup group;
     private string sceneToLoad;
     private bool isFading = false;
@@ -59,6 +62,12 @@ public class Fade : MonoBehaviour
         isFading = true;
         group.alpha = 0;
 
+        AudioSource audioSource = FindAnyObjectByType<AudioSource>();
+
+        Coroutine audioFade = null;
+
+        if (audioSource != null) audioFade = StartCoroutine(FadeAudio(audioSource));
+
         while (group.alpha < 1)
         {
             group.alpha += Time.deltaTime * fadeSpeed;
@@ -67,6 +76,8 @@ public class Fade : MonoBehaviour
 
         group.alpha = 1;
 
+        if (audioFade != null) yield return audioFade;
+
         AudioListener.pause = false;
 
         SceneManager.LoadScene(sceneToLoad);
@@ -74,5 +85,22 @@ public class Fade : MonoBehaviour
         yield return null;
 
         StartCoroutine(FadeIn());
+    }
+
+    IEnumerator FadeAudio(AudioSource audioSource)
+    {
+        float startVolume = audioSource.volume;
+        float timer = 0;
+
+        while (timer <= audioFadeDuration)
+        {
+            timer += Time.deltaTime;
+
+            audioSource.volume = Mathf.Lerp(startVolume, 0f, timer / audioFadeDuration);
+
+            yield return null;
+        }
+
+        audioSource.volume = 0f;
     }
 }

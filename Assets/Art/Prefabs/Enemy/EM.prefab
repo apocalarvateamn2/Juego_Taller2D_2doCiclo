@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: damage
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 44747821544650333, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 420856264193191750, guid: fe4f35bd162df7a43912d58295f48a5c, type: 3}
       propertyPath: m_Name
       value: EM
@@ -321,6 +325,6 @@ MonoBehaviour:
   - {fileID: 8300000, guid: c5e84dbc13535b546b6777367a4d9640, type: 3}
   - {fileID: 8300000, guid: 378aa0c7988e4954d908f2134d42d9a8, type: 3}
   fadeDuration: 0.8
-  detectionVolume: 0.3
+  detectionVolume: 0.1
   chaseVolume: 0.1
   deathVolume: 1

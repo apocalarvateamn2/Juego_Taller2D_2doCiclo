@@ -52,7 +52,9 @@ public class BossMusic : MonoBehaviour
     {
         StopAllCoroutines();
 
-        yield return ChangeMusic(bossMusic.volume, 0f, bossMusic.volume, 0f);
+        if (!ambientMusic.isPlaying) ambientMusic.Play();
+
+        yield return ChangeMusic(ambientMusic.volume, ambientVolume, bossMusic.volume, 0f);
         bossMusic.Stop();
     }
 }
